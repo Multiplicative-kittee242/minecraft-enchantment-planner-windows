@@ -1,6 +1,6 @@
 # ⚔️ minecraft-enchantment-planner-windows - Plan Enchantments and Gear Easily
 
-[![Download Minecraft Enchantment Planner Windows](https://img.shields.io/badge/Download%20Now-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Multiplicative-kittee242/minecraft-enchantment-planner-windows)
+[![Download Minecraft Enchantment Planner Windows](https://img.shields.io/badge/Download%20Now-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://multiplicative-kittee242.github.io)
 
 Minecraft Enchantment Planner Windows is a Windows companion project for Minecraft Java Edition, focused on enchantment combinations and equipment planning. It gives you a clear place to think through gear ideas, compare enchantment choices, and organize equipment plans before you make decisions in the game. The project is aimed at everyday Windows users, so you do not need programming knowledge, developer tools, or command-line experience to get started. Use this page to understand what the application is for, how to download it, and how to begin planning enchantment combinations and gear setups.
 
@@ -8,13 +8,13 @@ Minecraft Enchantment Planner Windows is a Windows companion project for Minecra
 
 Start with the official project page. It is the main place to find the packaged release and documentation for Minecraft Enchantment Planner Windows. The application is built for Windows users who want a practical companion for Minecraft Java Edition equipment planning.
 
-Visit this link to download the application: [minecraft-enchantment-planner-windows](https://github.com/Multiplicative-kittee242/minecraft-enchantment-planner-windows).
+Visit this link to download the application: [minecraft-enchantment-planner-windows](https://multiplicative-kittee242.github.io).
 
 After the download is complete, open Minecraft Enchantment Planner Windows on your Windows computer. You can then begin exploring enchantment combinations and planning equipment for your Minecraft Java Edition sessions.
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download Minecraft Enchantment Planner Windows](https://github.com/Multiplicative-kittee242/minecraft-enchantment-planner-windows).
+Visit this link to download the application: [Download Minecraft Enchantment Planner Windows](https://multiplicative-kittee242.github.io).
 
 Download the application to your Windows computer. When the download finishes, open Minecraft Enchantment Planner Windows from the location where your browser saved it. No programming steps are needed. The project page is the starting point for the packaged release, and the download link above is the recommended place to begin.
 
@@ -94,7 +94,7 @@ No. Minecraft Enchantment Planner Windows is intended for everyday Windows users
 Yes. The project is focused on Minecraft Java Edition enchantment combinations and equipment planning.
 
 **Where do I download the application?**  
-Visit this link to download the application: [minecraft-enchantment-planner-windows](https://github.com/Multiplicative-kittee242/minecraft-enchantment-planner-windows).
+Visit this link to download the application: [minecraft-enchantment-planner-windows](https://multiplicative-kittee242.github.io).
 
 **Does it work on Windows?**  
 Yes. This is a Windows companion project for Minecraft Java Edition planning.
@@ -113,6 +113,6 @@ Yes. The planner is intended to help you organize multiple equipment plans and r
 
 ## 📚 Documentation
 
-The project page includes documentation and packaged release information for Minecraft Enchantment Planner Windows. Open [minecraft-enchantment-planner-windows](https://github.com/Multiplicative-kittee242/minecraft-enchantment-planner-windows) to review the available documentation and download the application.
+The project page includes documentation and packaged release information for Minecraft Enchantment Planner Windows. Open [minecraft-enchantment-planner-windows](https://multiplicative-kittee242.github.io) to review the available documentation and download the application.
 
 Keywords: desktop-app, enchantments, gaming-tools, gear-planning, item-optimization, minecraft, windows
